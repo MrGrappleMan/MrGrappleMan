@@ -1,10 +1,21 @@
 # Recommended distros
 
-Recommended distributions for everyone based on hardware and use cases
-Heavy preference for nativeness and modern tooling
-Require atomicity or immutability to be on this list
+Require some form of atomic or immutable to be here
 
-## Desktops
+## How they were chosen?
+
+- Per hardware
+- Per use case
+- Experience
+- Tooling and stack involved
+- Rapid modern technology integration
+- Low overhead and increased efficiency
+- Experience
+
+## What influenced me to choose this list
+
+Whenever I distrohopped, I always appended almost ALL changes to a post install script in case anything goes wrong.
+This was for me to ensure OS reproducbility across installs and defend ricing/tweak progress from wiping away.
 
 If there is an app you want to run on a 24/7 headless server
 and they do not provide a headless/pure CLI variant or doesn't run without a desktop,
@@ -13,7 +24,7 @@ Your server does not deserve to run a desktop environment just for that.
 You will reduce component lifespan needlessly.
 A server is a server and a desktop is a desktop.
 
-### General Workstations
+## Desktop x86-64 only
 
 [Bluefin Dakota](https://projectbluefin.io/dakota/)
 
@@ -24,11 +35,10 @@ A server is a server and a desktop is a desktop.
 - Smooth delta updates
 - Homebrew ready
 
-### Gaming
+## Gaming Desktop/HTPC/Handheld x86-64 only
 
 [Bazzite](https://bazzite.gg/)
 
-- For casual gamers, Dakota is better
 - Best for dedicated serious competitive gaming PCs
 - Seamless controllers and hardware support
 - Suitable for gaming consoles or HTPCs
