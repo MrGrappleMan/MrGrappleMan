@@ -1,11 +1,11 @@
-# Minecraft Bedrock external packs
+# MCBE packs
 
 This is list of resources and packs that I like.
 No direct links will be pasted here, to comply with creator policies.
 
 ## Preferred
 
-Packs I personally use.
+Packs and resources that I use.
 Mainly for utility and minor performance enhancements.
 Individual reasons are given.
 
@@ -38,6 +38,20 @@ Individual reasons are given.
 ### [Complete Capitator](https://www.curseforge.com/minecraft-bedrock/addons/complete-capitator-allinone-veinminer)
 
 - Fast multiple block breaking
+
+### [AI player](https://www.curseforge.com/minecraft-bedrock/addons/ai-multiplayer-a-new-era-of-gameplay)
+
+### [PandaMine's Fullbright](https://www.curseforge.com/minecraft-bedrock/texture-packs/pandamines-fullbright-night-vision)
+
+- Vision in dark areas and caves
+
+### Astolfo Skin
+
+[Skin1](https://namemc.com/skin/85b636763c559f88)
+[Skin2](https://minecraft.novaskin.me/post/6489663293/astolfo)
+[Skin3](https://minecraft.novaskin.me/post/4324623070/astolfo3)
+
+- aight ;3
 
 ## Additional
 
