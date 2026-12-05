@@ -41,17 +41,22 @@ Individual reasons are given.
 
 ### [AI player](https://www.curseforge.com/minecraft-bedrock/addons/ai-multiplayer-a-new-era-of-gameplay)
 
+- Combat training
+- Advanced mechanics
+- Uses Beta APIs. Achievements off.
+
 ### [PandaMine's Fullbright](https://www.curseforge.com/minecraft-bedrock/texture-packs/pandamines-fullbright-night-vision)
 
 - Vision in dark areas and caves
+- Reduced visual strain for strategic mining
+- Mob defence
 
-### Astolfo Skin
+### Skin packs
 
-[Skin1](https://namemc.com/skin/85b636763c559f88)
-[Skin2](https://minecraft.novaskin.me/post/6489663293/astolfo)
-[Skin3](https://minecraft.novaskin.me/post/4324623070/astolfo3)
-
-- aight ;3
+[Astolfo1](https://namemc.com/skin/85b636763c559f88)
+[Astolfo2](https://minecraft.novaskin.me/post/6489663293/astolfo)
+[Astolfo3](https://minecraft.novaskin.me/post/4324623070/astolfo3)
+[Felix1](https://minecraft.novaskin.me/post/5616453351/felix-argyle-femboy-trap-maid-boy-eboy-anime)
 
 ## Additional
 
