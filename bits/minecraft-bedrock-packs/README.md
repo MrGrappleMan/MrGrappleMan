@@ -9,12 +9,14 @@ Packs and resources that I use.
 Mainly for utility and minor performance enhancements.
 Individual reasons are given.
 
-### [Glacier Client](https://glacierclient.xyz/)
+### [Ultimate Pvp essential](https://www.curseforge.com/minecraft-bedrock/texture-packs/ultimate-essential-bakuthebuilder)
 
-- Performance
 - Fast chest looting
-- Crosshair customization
-- Projectile particles
+
+### [FPS booster](https://www.curseforge.com/minecraft-bedrock/texture-packs/fps-booster-for-mcpe)
+
+- General performance improvements
+- Better minimum FPS levels
 
 ### [ESP Texture Pack](https://www.curseforge.com/minecraft-bedrock/addons/esp)
 
@@ -67,3 +69,11 @@ Packs worth a shot, see if you like them
 - Single tool for most block types
 - Partially ruins the point of the game
 - Multi block breaking support included
+
+### [Glacier Client](https://glacierclient.xyz/)
+
+- Performance
+- Fast chest looting
+- Crosshair customization
+- Projectile particles
+- Game crashes on joining a world
